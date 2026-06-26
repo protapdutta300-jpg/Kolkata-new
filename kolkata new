@@ -1,3 +1,34 @@
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Sananda 2
+http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Akash Aath
+http://103.159.180.34:5001/live/698.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Sun bangla
+http://103.159.180.34:5001/live/1669.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Colors bangla
+http://live.balajibroadband.com:3500/live/1369.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Colors bangla HD
+http://live.balajibroadband.com:3500/live/756.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Colors bangla cinema
+http://live.balajibroadband.com:3500/live/1657.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",SNB cinema
+http://103.182.83.246/hls/snbcinema.m3u8
+
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Nick bangla
+http://live.balajibroadband.com:3500/live/1341.m3u8
+
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="logo",Star jalsha HD
 https://xfireflix.my.id/mac.php?id=908682.m3u8
 
